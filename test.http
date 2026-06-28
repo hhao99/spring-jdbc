@@ -1,0 +1,16 @@
+@base_url=http://localhost:8080/api/v1/users
+
+### get users
+GET {{base_url}}
+
+### create user
+POST {{base_url}}
+content-type: application/json
+
+{
+    "name": "amy"
+}
+
+### delete user
+DELETE {{base_url}}/3
+
