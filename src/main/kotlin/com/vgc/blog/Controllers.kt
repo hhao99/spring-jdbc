@@ -3,6 +3,7 @@ package com.vgc.blog
 import org.springframework.web.bind.annotation.*
 import org.springframework.http.ResponseEntity
 @RestController
+@CrossOrigin(origins=["http://localhost:4200"])
 @RequestMapping("/api/v1/users")
 class UserControllers(val service: UserService) {
     
